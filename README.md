@@ -66,6 +66,6 @@ The app contains various examples of ML-Kit (Vision part), each example is prese
 </div>
 
 
-## 💼 Contact and Support
-Find me on [LinkedIn](https://www.linkedin.com/in/asmaamirkhan/) and feel free to mail me, [Asmaa 🦋](mailto:asmaamirkhan.am@gmail.com)
+## 💼 Contact for your future projects and consulting
+Find me on [LinkedIn](https://www.linkedin.com/in/muhammad-irfan-arshad-a8427a71/) and feel free to mail me, [Asmaa 🦋](mailto:mirfanarshad17@gmail.com)
 
